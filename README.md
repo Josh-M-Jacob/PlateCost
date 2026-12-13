@@ -1,5 +1,4 @@
-# PlateCost
-PlateCost 🍽️
+#PlateCost 🍽️
 
 PlateCost is a lightweight, mobile-first Progressive Web App (PWA) designed to effortlessly track daily meals, fixed meal rates, and miscellaneous food expenses. Built with zero external dependencies using vanilla HTML, CSS, and JavaScript, it keeps your daily dining budget organized right in your browser's local storage.
 
@@ -17,36 +16,6 @@ Inline Record Editing: Tap any logged day in the Expense Summary to modify meals
 
 Offline-Ready & Installable (PWA): Includes a built-in web manifest and persists all records locally via localStorage—no backend or internet connection required.
 
-🚀 Getting Started
-
-Since PlateCost is a self-contained single-file web application, getting started takes less than a minute.
-
-Prerequisites
-
-Any modern web browser (Chrome, Safari, Firefox, Edge).
-
-(Optional) A local static server (such as VS Code Live Server or Python) if you want to test PWA installation prompts locally.
-
-Installation
-
-Clone the repository:
-
-git clone https://github.com/yourusername/platecost.git
-
-
-Navigate to the project directory:
-
-cd platecost
-
-
-Launch the application:
-Open index.html directly in your browser, or serve it locally:
-
-# Using Python 3
-python -m http.server 8000
-
-
-Then visit http://localhost:8000 in your browser.
 
 💻 Usage
 
@@ -56,10 +25,6 @@ Add Extra Expenses: Tap Expenses → to enter additional snacks or drinks for th
 
 Save & Review: Tap Finish Day to save your record, then visit View Expense from the home screen to inspect monthly totals or edit past entries.
 
-🛠️ Built With
 
-HTML5 — Semantic structure & inline PWA Web Manifest
-
-CSS3 — Custom dark-mode theme, CSS variables, Grid/Flexbox layouts, and smooth animations
 
 Vanilla JavaScript — State management, dynamic calendar rendering, and localStorage persistence
