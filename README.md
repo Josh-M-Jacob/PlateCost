@@ -1,8 +1,8 @@
-#PlateCost 🍽️
+# PlateCost 🍽️
 
 PlateCost is a lightweight, mobile-first Progressive Web App (PWA) designed to effortlessly track daily meals, fixed meal rates, and miscellaneous food expenses. Built with zero external dependencies using vanilla HTML, CSS, and JavaScript, it keeps your daily dining budget organized right in your browser's local storage.
 
-✨ Features
+## ✨ Features
 
 Interactive Calendar View: Navigate months seamlessly, spot logged days at a glance with visual indicators, and tap any date to toggle Breakfast, Lunch, or Dinner.
 
@@ -17,14 +17,10 @@ Inline Record Editing: Tap any logged day in the Expense Summary to modify meals
 Offline-Ready & Installable (PWA): Includes a built-in web manifest and persists all records locally via localStorage—no backend or internet connection required.
 
 
-💻 Usage
+## 💻 Usage
 
 Log Meals: Tap Calendar on the home screen, select a date, and check off Breakfast, Lunch, or Dinner. Click Rates anytime to adjust your fixed meal prices.
 
 Add Extra Expenses: Tap Expenses → to enter additional snacks or drinks for that day and review your total daily cost.
 
 Save & Review: Tap Finish Day to save your record, then visit View Expense from the home screen to inspect monthly totals or edit past entries.
-
-
-
-Vanilla JavaScript — State management, dynamic calendar rendering, and localStorage persistence
